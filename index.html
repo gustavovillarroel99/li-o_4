@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site informativo</title>
+</head>
+<body>
+   <header>
+    <div id="titulo principal">
+        <h1>Site informativo sobre cascata, especificidade, combinadores, box model e display</h1>
+ 
+</div>
+   </header>
+   <main>
+    <h2>Oque é cascata?</h2>
+    <p>A cascata é o princípio que determina qual estilo CSS será aplicado a um elemento quando houver múltiplas regras conflitantes. Em outras palavras, quando várias regras CSS "brigam" para estilizar o mesmo elemento, a cascata decide qual delas "vence".</p>
+
+    <h2>A cascata leva em conta três fatores principais:</h2>
+    
+        <ul>
+            <li>Origem do estilo: por exemplo, estilos definidos pelo navegador, pelo usuário, ou pelo desenvolvedor.</li>
+            <li>Especificidade: que é uma regra de prioridade entre seletores CSS</li>
+            <li>Ordem das regras: regras definidas mais abaixo no código CSS normalmente têm prioridade sobre as de cima, se os outros fatores forem iguais.</li>
+        </ul>
+    
+        
+        <h2>Oque é Especificidade?</h2>
+        <p>A especificidade é um sistema de pontuação que o navegador usa para decidir qual regra CSS tem prioridade, quando várias regras aplicam-se ao mesmo elemento.</p>
+        <h3>Ordem:</h3>
+        <ul>
+            <li>Inline styles (dentro do elemento, no HTML com style="...") → mais forte.</li>
+            <li>IDs → muito fortes.</li>
+            <li>Classes, atributos e pseudo-classes → nível intermediário.</li>
+            <li>Elementos e pseudo-elementos → mais fracos.</li>
+        </ul>
+        <h2>Combinadores</h2>
+        <p>Combinadores servem para definir a relação entre seletores. Eles dizem como os elementos estão relacionados no HTML.</p>
+        <ol>
+            <li>Descendente (espaço " ")</li>
+            <p>Seleciona todos os elementos B que estão dentro de A, em qualquer nível de profundidade.</p>
+            <li>Filho direto (>)</li>
+            <p>Seleciona apenas os elementos B que são filhos imediatos de A.</p>
+            <li>Irmão adjacente (+)</li>
+            <p>Seleciona o primeiro elemento B que vem logo depois de A, no mesmo nível hierárquico.</p>
+            <li>Irmão geral (~)</li>
+            <p>Seleciona todos os elementos B que vêm depois de A, no mesmo nível hierárquico.</p>
+        </ol>
+        <h2>Box Model (Modelo de Caixa do CSS)</h2>
+        <p>O box model descreve como cada elemento HTML é representado como uma caixa retangular, formada por diferentes camadas:</p>
+        <ol>
+            <ul>
+                <li>1. Content (Conteúdo)
+
+                    É a área onde o texto, imagens ou outros conteúdos do elemento aparecem.
+                    
+                    Controlada pelas propriedades como:
+                    
+                    width (largura)
+                    
+                    height (altura)</li>
+                    <li>2. Padding (Preenchimento Interno)
+
+                        Espaço entre o conteúdo e a borda (border).
+                        
+                        Expande a área de fundo do elemento (background também ocupa o padding).
+                        
+                        Propriedades:
+                        
+                        padding-top, padding-right, padding-bottom, padding-left
+                        
+                        ou padding (atalho).</li>
+
+                        <li>3. Border (Borda)
+
+                            Envolve o conteúdo + padding.
+                            
+                            Pode ter espessura, estilo e cor.
+                            
+                            Propriedades:
+                            
+                            border-width, border-style, border-color
+                            
+                            ou border (atalho).</li>
+                            
+                            <li>4. Margin (Margem)
+
+                                Espaço externo que separa o elemento dos outros ao redor.
+                                
+                                Não tem cor (é sempre transparente).
+                                
+                                Propriedades:
+                                
+                                margin-top, margin-right, margin-bottom, margin-left
+                                
+                                ou margin (atalho).</li>
+                                <h2>Propriedade display no CSS</h2>
+                                <p>A propriedade display define como um elemento é renderizado na página, ou seja, como ele se comporta no fluxo do layout.</p>
+                                    <ol>
+                                        <ul>
+                                            <li>1. Block (bloco)
+
+                                                Ocupa toda a largura disponível da linha.
+                                                
+                                                Sempre começa em uma nova linha.
+                                                
+                                                Permite definir width, height, margin, padding.
+                                                
+                                                Exemplos de elementos com display: block por padrão:
+                                                
+                                                div, h1...h6,p, section.</li>
+                                                    <li>2. Inline (em linha)
+
+                                                        Ocupa apenas o espaço do conteúdo.
+                                                        
+                                                        Não quebra linha automaticamente.
+                                                        
+                                                        width e height não têm efeito.
+                                                        
+                                                        Exemplos de elementos inline:
+                                                        
+                                                        span, a, strong.</li>
+                                                            <li>3. Inline-block
+
+                                                                Mistura de inline e block.
+                                                                
+                                                                Fica em linha (como inline), mas aceita width, height, margin, padding (como block).</li>
+                                                                <li>4. Flex
+
+                                                                    Ativa o Flexbox, usado para layouts flexíveis.
+                                                                    
+                                                                    Organiza os elementos filhos em linha ou coluna, com alinhamentos e distribuições poderosas.</li>
+                                                                    <li>5. Grid
+
+                                                                        Ativa o CSS Grid Layout.
+                                                                        
+                                                                        Cria layouts baseados em linhas e colunas, muito útil para estruturas complexas.</li>
+                                                                        <li>6. None
+
+                                                                            Oculta o elemento completamente (não aparece e não ocupa espaço).
+                                                                            
+                                                                            Diferente de visibility: hidden (que esconde mas ainda ocupa espaço).</li>
+                                                                            <li>7. Tabela e variações
+
+                                                                                Alguns valores fazem o elemento se comportar como elementos de tabela.
+                                                                                
+                                                                                Exemplo</li>
+                                        </ul>
+                                    </ol>
+                        
+            </ul>
+        </ol>
+   </main>
+   <footer>
+    <a href="https://www.youtube.com/live/OFCjNmMJ-vc">Video auxilirar para o aprendizado da cascata, especificidade e combinadores</a><br>
+    <a href="https://www.youtube.com/live/gkEAHxja_s4">Video auxiliar para o aprendizado do box model e display</a>
+   </footer>
+</body>
+</html>
